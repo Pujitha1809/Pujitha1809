@@ -1,317 +1,450 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B42F6,100:F72585&height=200&section=header&text=Pujitha%20Mamidishetty&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B42F6,100:F72585&height=200&section=header&text=Pujitha%20Mamidishetty&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F72585&center=true&vCenter=true&random=false&width=800&height=100&lines=AI%2FML+Engineer+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Computer+Vision+Enthusiast+%F0%9F%91%81;Building+RAG+%26+LLM+Apps+%F0%9F%9A%80;300%2B+LeetCode+Problems+Solved+%F0%9F%8E%AF;Final-Year+B.Tech+Data+Science+%F0%9F%8E%93" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F72585&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer;Full+Stack+Developer;Building+RAG+%26+LLM+Apps;Computer+Vision+Enthusiast;Final-Year+B.Tech+Data+Science" alt="Typing intro"/>
 
-<br>
-
-<!-- Social Links -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/pujitha-mamidishetty/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5"/>
-  </a>
-  <a href="https://github.com/Pujitha1809">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717"/>
-  </a>
-  <a href="https://pujitha-portfolio-rust.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-7B42F6?style=for-the-badge&logo=vercel&logoColor=white&labelColor=7B42F6"/>
-  </a>
-  <a href="https://leetcode.com/u/TensorKnights/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=FFA116"/>
-  </a>
-  <a href="mailto:mamidishettypujitha00@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836"/>
-  </a>
-</p>
-
-<!-- Animated Divider -->
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pujitha-mamidishetty/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7B42F6?style=for-the-badge&logo=vercel&logoColor=white)](https://pujitha-portfolio-rust.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/TensorKnights/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamidishettypujitha00@gmail.com)
 
 </div>
 
-<!-- About Me Section -->
-<img align="right" alt="Coding" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+## 👩‍💻 About Me
 
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> About Me
+I'm a final-year **B.Tech Data Science** student at **UMIT, Mumbai** (CGPA **8.67**, graduating May 2027). I like taking a model or an idea all the way to something people can open and use.
 
-```javascript
-const pujitha = {
-    pronouns: "She/Her",
-    location: "Mumbai, India 🇮🇳",
-    education: "B.Tech Data Science, UMIT Mumbai (CGPA: 8.39)",
-    currentRole: "Open to full-time roles & 6-month internships from Jan 2027 🔭",
-    interests: ["Generative AI", "RAG Systems", "Computer Vision", "LLM Apps"],
-    exploring: ["AI Agents", "MLOps", "Google Cloud", "Advanced RAG"],
-    openSource: "GSSoC'26 Contributor (AI/Agents Track)",
-    funFact: "Solved 300+ LeetCode problems and still debugging life 😄",
+- 🔭 Open to **full-time roles and 6-month internships from Jan 2027**
+- 🧠 Interests: Generative AI, RAG systems, computer vision, LLM apps
+- 🌱 Exploring: AI agents, MLOps, Google Cloud, advanced RAG
+- 🤝 GSSoC'26 Contributor (AI/Agents track)
 
-    lifeLoop: function () {
-        while (alive) {
-            learn();
-            build();
-            train_models();
-            ship();
-        }
-    }
-};
-```
+---
 
-<br clear="right"/>
+## 🛠️ Tech Stack
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<h4 align="center">Languages</h4>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css" /></p>
+
+<h4 align="center">AI / ML & Data</h4>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" /></p>
+
+<h4 align="center">Frameworks</h4>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,fastapi,flask,tailwind" /></p>
+
+<h4 align="center">Databases</h4>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql" /></p>
+
+<h4 align="center">DevOps & Tools</h4>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,postman,vscode" /></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hugging_Face-F5A623?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_BI-C9A40A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Render-2E9E87?style=flat-square"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💬 TruthCircle Live – Real-Time Group Chat Fact-Checking Engine
-A real-time chat platform that fact-checks claims inline as people talk.
+<p align="center"><img src="https://img.shields.io/badge/PROJECTS-17-A855F7?style=for-the-badge&labelColor=555" /><img src="https://img.shields.io/badge/LIVE_DEMOS-9-00BFFF?style=for-the-badge&labelColor=555" /><img src="https://img.shields.io/badge/DOMAINS-AI_%7C_FULL--STACK_%7C_DATA-22C55E?style=for-the-badge&labelColor=555" /></p>
 
-- ⚡ **120 ms** cached responses &nbsp;•&nbsp; 🛡 Spam detection &nbsp;•&nbsp; 📡 Latency telemetry
-- 🔀 Concurrent FastAPI pipeline (`asyncio.gather`) over SerpApi + You.com &nbsp;•&nbsp; 🔌 WebSocket room sync
-- 🐳 Dockerized &nbsp;•&nbsp; 🔁 GitHub Actions CI/CD &nbsp;•&nbsp; 🗄 MongoDB + PostgreSQL persistence
+## 🆕 Latest Builds
 
-`Python` `FastAPI` `React` `Vite` `WebSockets` `MongoDB` `PostgreSQL` `Docker` `GitHub Actions`
+### 🛡️ TruthCircle Live
+<sub>Real-time group chat misinformation firewall · Beyond 9to5 Buildathon</sub>
 
-🔗 [GitHub](https://github.com/Pujitha1809/TruthCircle-Live-) &nbsp;|&nbsp; 🌐 [Live Demo](https://truth-circle-live.vercel.app/)
+Rumours and scams spread in group chats, and a private fact-check bot only informs one person. TruthCircle checks the claim **inside the chat**, so the whole group sees the verdict.
 
----
+- 🔎 Mention `@truthcircle` to post a **Credibility Card** with verdict, outlet consensus and citations
+- 🔀 Concurrent FastAPI pipeline (`asyncio.gather`) over SerpApi (Google News, fact-check search, page extraction) and You.com cited research
+- 🖼️ In-browser OCR (Tesseract.js) reads claims from forwarded screenshots
+- 🚨 Flags likely spam and scam messages, with one-click deep verification
+- 🔌 Rooms with invite codes, WebSocket sync and community voting
+- 🗣️ Polite ready-to-send replies in English, Hindi and Hinglish
 
-### 🎤 HireLoop – AI-Powered Mock Interview Platform
-An end-to-end AI interview platform supporting technical, HR, coding, and system design interviews.
+`React` `Vite` `Tailwind` `Python` `FastAPI` `WebSockets` `MongoDB`
 
-- 🤖 Gemini-powered interviewer &nbsp;•&nbsp; 🎙 Voice-based interviews &nbsp;•&nbsp; 💻 Secure code execution sandbox
-- 📊 Real-time AI feedback &nbsp;•&nbsp; 📈 Big-O analysis &nbsp;•&nbsp; 🧠 System design canvas &nbsp;•&nbsp; 🎯 Personalized reports
+📂 [**Repository**](https://github.com/Pujitha1809/TruthCircle-Live-) · 🚀 [**Live Demo**](https://truth-circle-live.vercel.app/)
 
-`React` `Node.js` `Express` `Gemini API` `Isolated-VM` `Web Audio API` `Tailwind CSS`
+🧪 Earlier prototype: [Truthcircle](https://github.com/Pujitha1809/Truthcircle)
 
-🔗 [GitHub](https://github.com/Pujitha1809/REPLACE_WITH_HIRELOOP_REPO) &nbsp;|&nbsp; 🌐 [Live Demo](REPLACE_WITH_HIRELOOP_DEMO_URL)
+### 📊 Olist Analytics Warehouse & Revenue Simulator
+<sub>Analytics engineering · ~100K e-commerce orders</sub>
 
----
+An end-to-end BI platform that turns 9 raw CSVs from the Brazilian Olist dataset into a tested warehouse and an interactive dashboard.
 
-### 📚 AI Study Buddy – Full-Stack RAG Application
-Upload PDFs and chat with your study material using Retrieval-Augmented Generation (RAG).
+- 🏗️ DuckDB **7-table Kimball star schema** that prevents join fan-out
+- 🧮 **7 SQL marts** (window functions, CTEs): KPIs, cohorts, RFM, delivery impact, logistics
+- ✅ 11 warehouse checks, 1 mart reconciliation and GitHub Actions CI
+- 💡 Finding: orders more than 7 days late averaged **1.70★**, and 79% of them got 1–2 star ratings
+- 🎛️ Streamlit + Plotly dashboard with a **What-If Revenue Simulator**
 
-- 📄 PDF chunking & Gemini embeddings &nbsp;•&nbsp; 🔍 MongoDB Atlas Vector Search &nbsp;•&nbsp; 💬 Source-grounded Q&A with anti-hallucination guardrails
-- 🧠 Persistent session memory &nbsp;•&nbsp; 🌊 Streaming responses &nbsp;•&nbsp; 📝 AI-generated notes & cheat sheets
+`Python` `SQL` `DuckDB` `Streamlit` `Plotly` `GitHub Actions`
 
-`React` `Node.js` `Express` `MongoDB Atlas Vector Search` `Gemini Embeddings` `Tailwind CSS` `Render`
+📂 [**Repository**](https://github.com/Pujitha1809/olist-analytics-warehouse) · 🚀 [**Live Demo**](https://olist-analytics-warehouse-3elehuuhspqskxsm4dj4hj.streamlit.app/)
 
-🔗 [GitHub](https://github.com/Pujitha1809/AI-Study-Buddy) &nbsp;|&nbsp; 🌐 [Live Demo](https://study-buddy-ui-bfuf.onrender.com/)
+### 🏏 Match Companion
+<sub>Live fantasy cricket assistant · Dream11 Forward Deployed Engineer assignment</sub>
 
----
+Fans often can't tell why their fantasy points changed, or what they missed. Match Companion replays a match ball by ball and explains every point.
 
-### 🤟 SignScript – Real-Time ASL Translator
-Real-time American Sign Language recognition system powered by Deep Learning.
+- ⚡ **Explain My Points** breaks down each scoring event; catch-up view for late joiners
+- 👑 **What-If Captain** compares captain choices
+- 🎯 Points are computed by deterministic Python. The LLM only narrates, so it cannot invent scores
+- 🗣️ English and Hinglish commentary, with cached and template fallbacks
+- 🧪 Unit tests for scoring rules and narrator fallback; data from the 2024 T20 World Cup Final
 
-- 🖐 CNN trained from scratch on **87,000+ images** across 29 classes &nbsp;•&nbsp; 🎯 **95.99% validation accuracy**
-- 🎥 Live webcam recognition &nbsp;•&nbsp; 🤖 MediaPipe hand tracking &nbsp;•&nbsp; 🔊 Text-to-speech output &nbsp;•&nbsp; ✍ Predictive word builder
+`Python` `Streamlit` `Gemini API` `Pytest`
 
-`TensorFlow` `Keras` `MediaPipe` `OpenCV` `Flask` `Python`
+📂 [**Repository**](https://github.com/Pujitha1809/Match-companion) · 🚀 [**Live Demo**](https://match-companion.streamlit.app/)
 
-🔗 [GitHub](https://github.com/Pujitha1809/SignScript)
 
----
-
-### 📄 AI Resume Screening & Matching Engine
-Parses resumes and scores candidate–job fit with an explainable 0–100 compatibility score.
-
-- 🗂 PDF/DOCX/TXT parser &nbsp;•&nbsp; 🎯 **98.4% accuracy** across 25 domains &nbsp;•&nbsp; 🔎 TF-IDF + cosine similarity + KNN
-- 🧱 Flask microservice with MySQL storage, input sanitization & schema validation
-
-`Python` `Flask` `MySQL` `Scikit-learn` `NLP` `TF-IDF` `KNN`
-
-🔗 [GitHub](https://github.com/Pujitha1809/ResumeScreeningSystem) &nbsp;|&nbsp; 🌐 [Live Demo](https://resumescreeningsystem-1.onrender.com/)
-
----
-
-### 🏭 Predictive Maintenance for Industrial IoT
-Failure-risk prediction for machines, built during my SureProEd internship.
-
-- 📉 10,000 machine records, 3.4% failures &nbsp;•&nbsp; 🌲 Class-weighted Random Forest vs XGBoost
-- 🎯 **0.986 ROC-AUC**, 0.835 failure-class F1 &nbsp;•&nbsp; ✅ 5-fold stratified CV (0.979 ± 0.006)
-- 📊 Streamlit dashboard: live risk prediction, CSV fleet batch scoring, model-performance page
-
-`Python` `Scikit-learn` `XGBoost` `Streamlit` `Plotly`
-
-🌐 [Live Demo](https://predictive-maintenance-for-industrialiot.streamlit.app/)
-
----
-
-### 🚗 RVTAS – Real-Time Vehicle & Traffic Analysis System
-A modular, YAML-configured CPU-only computer vision pipeline for vehicle speed estimation and pedestrian detection.
-
-- 🧩 9-stage pipeline: MOG2, Lucas-Kanade optical flow, homography, HOG+SVM
-- 🧪 17 PyTest unit tests &nbsp;•&nbsp; ☁ Deployed on Render
-
-`Python` `OpenCV` `HOG+SVM` `Optical Flow` `PyTest`
-
-🌐 [Live Demo](https://real-time-traffic-analysis-rk13.onrender.com)
-
----
-
-### 🗣 Senticore – English/Hindi Sentiment & Intent Library
-A Python library for sentiment and intent analysis in English and Hindi, with a clean public API.
-
-- ⚙ Cython-accelerated preprocessing &nbsp;•&nbsp; 📏 Rule engine backed by an ML fallback
-
-`Python` `Cython` `NLP` `Scikit-learn`
-
-🔗 [GitHub](https://github.com/Pujitha1809/REPLACE_WITH_SENTICORE_REPO)
-
----
-
-### 🏥 Healthcare Text Summarization
-Summarization of healthcare text with Hugging Face Transformers, evaluated using ROUGE.
-
-`Python` `Hugging Face Transformers` `NLP` `ROUGE`
-
-🔗 [GitHub](https://github.com/Pujitha1809/REPLACE_WITH_SUMMARIZATION_REPO)
-
----
-
-### 🌫 Air Pollution Mapping Pipeline
-Developed data ingestion and preprocessing pipelines for an NSF-funded environmental research initiative (CUNY).
-
-- 📡 Processed real-time IoT sensor data &nbsp;•&nbsp; 🧹 Automated cleaning, validation & anomaly detection
-- 📊 SQL quality checks &nbsp;•&nbsp; 🌍 Pollution mapping &nbsp;•&nbsp; 🤝 Presented to CUNY & NSF, earning letters of recognition
-
-`Python` `Pandas` `NumPy` `SQL` `Data Analysis`
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 💼 Experience
-
-**AI & ML Intern — SureProEd** *(Feb 2026 – Jun 2026)*
-- Built a predictive-maintenance model (**0.986 ROC-AUC**) and deployed it as a Streamlit dashboard
-- Developed **Senticore**, an English/Hindi sentiment & intent analysis library
-- Built **RVTAS**, a CPU-only computer vision pipeline with 17 PyTest tests
-- Integrated OpenAI & Gemini APIs
-
-**Research Intern — NSF Funded Initiative, CUNY** *(Jan 2025 – Feb 2025)*
-- Built pollution mapping pipelines, processed IoT sensor datasets, collaborated with international researchers
-
-**Web Development Intern — CodeSoft**
-- Built responsive websites, improved application performance, optimized frontend UX
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🛠 Tech Arsenal
-
-<div align="center">
+## 🧠 AI / ML & Computer Vision
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td width="50%" valign="top">
 
-#### 🎨 Frontend & Full Stack
-<div align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white" />
-</div>
+### 🤟 SignScript
+<sub>Real-time ASL-to-text translator</sub>
 
-#### 🤖 AI / Machine Learning
-<div align="center">
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</div>
+Point a webcam, sign a letter and watch it appear as text, with speech output.
+
+- 🧱 Custom CNN (6 conv + 3 dense layers, ~4.6M parameters)
+- 📦 87,000+ images, 29 classes
+- 🎯 **95.99% validation accuracy**
+- 🖐️ MediaPipe hand cropping, Flask prediction API
+- 🔊 Automatic word builder and text-to-speech
+
+`TensorFlow` `Keras` `MediaPipe` `OpenCV` `Flask`
+
+📂 [**Repository**](https://github.com/Pujitha1809/SignScript)
 
 </td>
-<td valign="top" width="50%">
+<td width="50%" valign="top">
 
-#### 🗄️ Database & Cloud
-<div align="center">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</div>
+### 📚 AI Study Buddy
+<sub>Full-stack RAG application</sub>
 
-#### 💻 Languages & Tools
-<div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-</div>
+Upload a PDF and study by chatting with it.
+
+- 📄 PDF parsing and chunking
+- 🔍 Gemini embeddings with cosine-similarity retrieval
+- 💬 Answers grounded in the uploaded material
+- 📝 Notes, cheat sheets and quizzes
+- 🎨 Responsive React interface
+
+`React` `Vite` `Node.js` `Express` `Gemini API` `Tailwind`
+
+📂 [**Repository**](https://github.com/Pujitha1809/AI-Study-Buddy) · 🚀 [**Live Demo**](https://study-buddy-ui-bfuf.onrender.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎤 HireLoop
+<sub>AI mock interview platform</sub>
+
+Practise technical, HR, coding and system design rounds with company-style interviewer personas.
+
+- 🤖 Gemini interviewer with structured scorecards
+- 💻 Code runs in an `isolated-vm` sandbox, with Big-O review
+- 🎙️ Voice interviews with Web Audio visualisation
+- 🧠 System design whiteboard
+- ⭐ STAR analysis of behavioural answers
+
+`React` `Vite` `Node.js` `Express` `Gemini API` `Web Audio API`
+
+📂 [**Repository**](https://github.com/Pujitha1809/HireLoop) · 🚀 [**Live Demo**](https://client-one-sigma-55.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Resume Screening System
+<sub>ML classifier and JD matcher</sub>
+
+Upload a PDF, DOCX or TXT resume to predict its category or score it against a job description.
+
+- 🏷️ Top-5 predictions across 25 job categories (TF-IDF + KNN)
+- 📈 **98.4% accuracy**
+- 🎯 0–100 ATS-style match score
+- 🔑 Matched and missing keywords
+- 🚩 Red flags such as missing metrics or keyword stuffing
+
+`Python` `Flask` `Scikit-learn` `TF-IDF` `KNN`
+
+📂 [**Repository**](https://github.com/Pujitha1809/ResumeScreeningSystem) · 🚀 [**Live Demo**](https://resumescreeningsystem-1.onrender.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 Predictive Maintenance for Industrial IoT
+<sub>SureProEd internship</sub>
+
+Predicts machine failure risk from 10,000 records where only 3.4% are failures.
+
+- 🌲 Class-weighted Random Forest compared with XGBoost
+- 🎯 **0.986 ROC-AUC**, 0.835 failure-class F1
+- ✅ 5-fold stratified CV: 0.979 ± 0.006
+- ⚡ Live risk prediction and CSV batch scoring
+- 📊 Model performance page
+
+`Python` `Scikit-learn` `XGBoost` `Streamlit` `Plotly`
+
+🚀 [**Live Demo**](https://predictive-maintenance-for-industrialiot.streamlit.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 RVTAS
+<sub>Real-time vehicle and traffic analysis</sub>
+
+Classical computer vision for speed estimation and pedestrian detection, running on CPU with no deep learning.
+
+- 🧩 9-stage, YAML-configured pipeline
+- 🎞️ MOG2 background subtraction, Lucas-Kanade optical flow
+- 📐 Homography converts pixel motion to km/h
+- 🚶 HOG + SVM pedestrian detection
+- 🔥 Annotated video and traffic heatmap
+
+`Python` `OpenCV` `Flask` `PyTest`
+
+📂 [**Repository**](https://github.com/Pujitha1809/Real-Time-Traffic-Analysis) · 🚀 [**Live Demo**](https://real-time-traffic-analysis-rk13.onrender.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗣️ Senticore
+<sub>English/Hindi sentiment and intent library</sub>
+
+A Python library with a small API for analysing customer messages.
+
+- 😊 Positive, negative or neutral sentiment with a score
+- 🎯 Intents: refund, complaint, inquiry, compliment, escalation
+- 🚨 Urgency detection
+- 📦 Single and batch analysis
+- ⚙️ Cython-accelerated preprocessing and inference
+
+`Python` `Cython` `NLP` `Scikit-learn`
+
+📂 [**Repository**](https://github.com/Pujitha1809/Senticore)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 Healthcare Text Summarization
+<sub>NLP project</sub>
+
+Condenses long healthcare text into short summaries and measures their quality.
+
+- 🤗 Hugging Face Transformer models
+- 📏 Evaluated with ROUGE
+
+`Python` `Transformers` `NLP` `ROUGE`
+
+
 
 </td>
 </tr>
 </table>
 
-</div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+## 🌍 Research, Frontend & Foundations
 
-## 🏆 Achievements
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🎯 300+ LeetCode Problems Solved
-- 🌱 GSSoC'26 Contributor (AI/Agents Track)
-- 🏅 Google AI Essentials
-- 🏅 Python Essentials (Cisco)
-- 🏅 SQL Intermediate (HackerRank)
-- 🧠 AI & ML Internship — SureProEd
-- 🏆 Shortlisted: Mumbai Hacks 2025 (Agentic AI) & Zomathon
-- 🔬 NSF Research Project Intern — letters of recognition from CUNY & NSF
-- 👩‍💼 Head of Logistics, SNDT ACM-W Student Chapter (300+ participants)
+### 🌫️ Air Pollution Mapping Pipeline
+<sub>NSF-funded research, CUNY</sub>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+Data ingestion and preprocessing for environmental sensor data.
 
-## 📊 GitHub Statistics
+- 📡 Real-time IoT sensor processing
+- 🧹 Cleaning, validation and anomaly detection
+- 📊 SQL quality checks and pollution mapping
+- 🤝 Presented to CUNY and NSF
+
+`Python` `Pandas` `NumPy` `SQL`
+
+
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 React UIKit Core
+<sub>Component library with no external UI dependencies</sub>
+
+12 accessible components built with React, native DOM APIs and CSS Modules.
+
+- ♿ WAI-ARIA patterns, focus trapping, keyboard navigation
+- 🎨 Theming with CSS variables
+- 🧪 Vitest and Storybook
+- 📊 Sortable data table, modal, toast, pagination and more
+
+`React` `TypeScript` `Vite` `Vitest` `Storybook`
+
+📂 [**Repository**](https://github.com/Pujitha1809/UIKit)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ♻️ ScrapCycle
+<sub>Marketplace for reusable household items</sub>
+
+A multi-page front end for buying and reusing household goods.
+
+- 🛍️ Product listing and cart pages
+- 🔐 Login and registration screens
+
+`HTML` `CSS` `JavaScript`
+
+📂 [**Repository**](https://github.com/Pujitha1809/ScrapCycle-)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Body Detection
+<sub>Computer vision basics</sub>
+
+Detects people in images and draws bounding boxes.
+
+- 🔍 Haar Cascade classifier
+- 🖼️ Sample input and output included
+
+`Python` `OpenCV`
+
+📂 [**Repository**](https://github.com/Pujitha1809/Body-Detection)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧮 Calculator
+<sub>Web fundamentals</sub>
+
+A simple, user-friendly calculator.
+
+- ➕ Addition, subtraction, multiplication and division
+
+`HTML`
+
+📂 [**Repository**](https://github.com/Pujitha1809/Calculator-)
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Portfolio
+<sub>Personal website</sub>
+
+My projects, experience and skills in one place.
+
+- 🎨 Built with React, TypeScript, Tailwind and Framer Motion
+
+`React` `Vite` `TypeScript` `Tailwind`
+
+🚀 [**Live Demo**](https://pujitha-portfolio-rust.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+
+---
+
+## 💼 Experience
+
+**AI & ML Intern · SureProEd** *(Feb 2026 – Jun 2026)*
+- Built a predictive maintenance model (0.986 ROC-AUC) and deployed it as a Streamlit dashboard
+- Developed Senticore and RVTAS, and integrated OpenAI and Gemini APIs
+
+**Research Intern · NSF-funded initiative, CUNY** *(Jan 2025 – Feb 2025)*
+- Built pollution mapping pipelines, processed IoT sensor datasets and worked with international researchers
+
+**Web Development Intern · CodeSoft**
+- Built responsive websites and improved performance and frontend UX
+
+## 🏅 Achievements
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🎓 Academic & Research
+- CGPA 8.67
+- NSF research intern
+- Letters of recognition from CUNY & NSF
+
+</td>
+<td width="33%" valign="top">
+
+### 🚀 Hackathons & Open Source
+- Shortlisted: Mumbai Hacks 2025 & Zomathon
+- Beyond 9to5 Buildathon participant
+- GSSoC'26 Contributor
+
+</td>
+<td width="33%" valign="top">
+
+### 🌐 Certifications & Leadership
+- Google AI Essentials
+- Cisco Python Essentials
+- HackerRank SQL (Intermediate)
+- Head of Logistics, SNDT ACM-W (300+ participants)
+
+</td>
+</tr>
+</table>
+
+## 🧩 Problem Solving
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pujitha1809&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F72585&icon_color=F72585&text_color=FFFFFF&count_private=true&include_all_commits=true" />
-  <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Pujitha1809&theme=tokyonight&hide_border=true&background=0D1117&stroke=F72585&ring=F72585&fire=FF6B6B&currStreakLabel=F72585" />
+
+**300+ LeetCode problems solved**
+
+<a href="https://leetcode.com/u/TensorKnights/"><img src="https://leetcard.jacoblin.cool/TensorKnights?theme=dark&ext=heatmap" alt="LeetCode stats"/></a>
+
 </div>
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pujitha1809&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F72585&text_color=FFFFFF" />
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pujitha1809&custom_title=Contribution%20Graph&hide_border=true&bg_color=0D1117&color=F72585&line=7B42F6&point=FFFFFF&area=true&area_color=F72585" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## 🐍 Contribution Snake
+## 📊 GitHub Activity
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pujitha1809/Pujitha1809/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pujitha1809/Pujitha1809/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Pujitha1809/Pujitha1809/output/github-snake.svg" />
-  </picture>
-</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pujitha1809&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pujitha1809&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=Pujitha1809&theme=tokyonight&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pujitha1809&theme=tokyo-night&hide_border=true&area=true"/>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pujitha1809/Pujitha1809/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Pujitha1809/Pujitha1809/output/github-snake.svg"/>
+</picture>
 
 ### 📬 Let's Connect
+[Email](mailto:mamidishettypujitha00@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pujitha-mamidishetty/) · [Portfolio](https://pujitha-portfolio-rust.vercel.app/)
 
-📧 mamidishettypujitha00@gmail.com &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/pujitha-mamidishetty/) &nbsp;|&nbsp; 🌐 [Portfolio](https://pujitha-portfolio-rust.vercel.app/) &nbsp;|&nbsp; 💻 [LeetCode](https://leetcode.com/u/TensorKnights/)
-
-⭐ Thanks for visiting my profile!
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7B42F6,100:F72585&height=100&section=footer"/>
 
 </div>
 
